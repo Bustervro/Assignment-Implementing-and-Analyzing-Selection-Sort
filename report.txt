@@ -1,0 +1,95 @@
+# Selection Sort Assignment Report
+
+## Introduction
+
+For this assignment, I learned how Selection Sort works. Selection Sort looks for the smallest number in a list and moves it to the correct spot. It keeps doing this until the whole list is sorted from smallest to biggest.
+
+## Code Implementation
+
+I created a Selection Sort program in Python. The program goes through the list, finds the smallest value, and swaps it with the current position. This process repeats until the list is fully sorted.
+
+## Test Cases
+
+### Test Case 1: Random Array
+
+Input:
+[45, 18, 92, 7, 33]
+
+Output:
+[7, 18, 33, 45, 92]
+
+The program sorted the numbers correctly.
+
+### Test Case 2: Already Sorted Array
+
+Input:
+[1, 2, 3, 4, 5]
+
+Output:
+[1, 2, 3, 4, 5]
+
+The list stayed the same because it was already sorted.
+
+### Test Case 3: Descending Order Array
+
+Input:
+[5, 4, 3, 2, 1]
+
+Output:
+[1, 2, 3, 4, 5]
+
+The program successfully sorted the list from smallest to largest.
+
+### Test Case 4: All Elements the Same
+
+Input:
+[7, 7, 7, 7, 7]
+
+Output:
+[7, 7, 7, 7, 7]
+
+Since all values were the same, nothing changed.
+
+### Test Case 5: Empty Array
+
+Input:
+[]
+
+Output:
+[]
+
+The program handled the empty list without errors.
+
+### Test Case 6: Single Element Array
+
+Input:
+[10]
+
+Output:
+[10]
+
+The program handled a list with one number correctly.
+
+## Time Complexity
+
+Selection Sort uses two loops. The first loop goes through the list, and the second loop looks for the smallest value. Because both loops work together, the algorithm takes O(n²) time. This means it can become slow when the list gets very large.
+
+## Space Complexity
+
+Selection Sort only uses a few extra variables while sorting. It does not create another list. Because of this, the space complexity is O(1).
+
+This is called an in-place sorting algorithm because it sorts the original list without using much extra memory.
+
+## Stability
+
+Selection Sort is not a stable sorting algorithm. When values are swapped, equal items can change their order.
+
+For example, if two items have the same value, they may end up switching places after sorting.
+
+## Optional Enhancement
+
+I also created a version that sorts numbers from largest to smallest. To do this, I changed the comparison so the program looks for the largest value instead of the smallest value during each pass.
+
+## Conclusion
+
+This assignment helped me understand how Selection Sort works. I learned how the algorithm finds the smallest number and moves it into the correct position. I also learned about time complexity, space complexity, and why Selection Sort is not always the best choice for very large lists. Overall, it was a good way to practice sorting algorithms in Python.
